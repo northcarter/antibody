@@ -20,4 +20,4 @@ These checks establish that the examples distinguish selected behaviors and the 
 
 ## Agent trials
 
-No agent trials were run in this evaluation. The comparative rates, retrieval accuracy, context overhead and safety behavior remain unmeasured. E06, E07, E08 and E10 have [manual procedures](scenarios.md) only. No performance improvement is claimed.
+No agent trials were completed. A later [release check](release.md) was blocked before testing. See the [E02 replay](../examples/quantity.md) for separate local evidence. The comparative rates, retrieval accuracy, context overhead and safety behavior remain unmeasured. E06, E07, E08 and E10 have [manual procedures](scenarios.md) only. No performance improvement is claimed.

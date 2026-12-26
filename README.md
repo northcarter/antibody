@@ -8,7 +8,7 @@ ANTIBODY is an Agent Skill that connects a verified failure to a regression chec
 
 > Software evolves. Agents forget. **ANTIBODY remembers.**
 
-**In development.** Project discovery has been tested on Windows with Codex CLI and Claude Code. Cross-session behavior and regression prevention rates remain unmeasured.
+**[Private preview](evaluations/release.md).** Project discovery has been tested on Windows with Codex CLI and Claude Code. Cross-session behavior and regression prevention rates remain unmeasured.
 
 ## Quick start
 
@@ -34,6 +34,8 @@ ANTIBODY uses the host agent and the project's existing checks. It requires no a
 **Before a related change**, search the index by path, component, dependency and behavior. Open relevant records, compare the current code with the protected rule and run the checks before and after editing when safe.
 
 [Immunization protocol](references/immunization-protocol.md) · [Validation](references/validation.md) · [Lifecycle](references/lifecycle.md)
+
+[Walk through a real test failure, fix and recurrence](examples/quantity.md) using a synthetic backend example.
 
 ## Three tasks to try
 
