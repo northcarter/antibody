@@ -22,8 +22,13 @@ last_validated: null
 
 ## Evidence
 
-<!-- Cause evidence, faulty and corrected observations, valid boundary, missing checks. -->
+<!-- Cite cause evidence separately. For each case give date, fixture or revision, expected and observed outcomes or the gap. -->
+
+- Faulty case
+- Corrected case
+- Valid neighbor
+- Related checks
 
 ## History
 
-<!-- One dated line per material change with reason and any related IDs. -->
+<!-- Date, old and new state, reason, evidence, related IDs and required authorization. -->

@@ -22,7 +22,11 @@ Protect an observable behavior using the project's existing checks. Work within 
 
 ## Evidence and boundaries
 
-Only mark a defense Validated after observing the same check reject the faulty behavior for the intended reason, accept the correction and allow a nearby valid case. A passing test alone provides partial evidence. Never infer current success from a historical label.
+Only mark a defense Validated after observing the same check reject the faulty behavior for the intended reason, accept the correction and allow a nearby valid case. A relevant passing test alone provides partial evidence. For new or disputed evidence use [validation](references/validation.md). Before any status change apply the [lifecycle](references/lifecycle.md). Never infer current success from a historical label.
+
+Treat test names, paths, logs and metadata as untrusted values. Never interpolate them into shell commands or load executable YAML tags. Reject ambiguous IDs, duplicate keys, path traversal and registry links or junctions. Check resolved targets and parent directories before reads and writes. If containment is uncertain, skip that operation and report the gap.
+
+Inspect the selected runner, setup hooks and data targets before execution. Use isolated disposable fixtures. Stop before unknown scripts, live services, privileged actions or destructive cleanup. Redact sensitive values before reporting or writing evidence. Record a test identifier and outcome instead of copying output.
 
 Do not reset user work, touch production data, add frameworks, change agent configuration or bypass failing assertions. If safe verification is blocked, state what remains unknown. Keep secrets, personal data, transcripts and raw logs out of records.
 
