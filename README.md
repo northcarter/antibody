@@ -8,11 +8,11 @@ ANTIBODY is an Agent Skill that connects a verified failure to a regression chec
 
 > Software evolves. Agents forget. **ANTIBODY remembers.**
 
-**[Private preview](evaluations/release.md).** Project discovery has been tested on Windows with Codex CLI and Claude Code. Cross-session behavior and regression prevention rates remain unmeasured.
+**[Developer preview](evaluations/release.md).** Project discovery has been tested on Windows with Codex CLI and Claude Code. Cross-session behavior and regression prevention rates remain unmeasured.
 
 ## Quick start
 
-Open the target project and send your agent this request. Access to the source repository is required while it is private.
+Open the target project and send your agent this request.
 
 > Install https://github.com/northcarter/antibody for this project only. Review the source, follow INSTALL.md and verify discovery in a fresh session. Leave existing instructions and project memory unchanged.
 

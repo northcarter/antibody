@@ -1,6 +1,6 @@
 # Install ANTIBODY
 
-Open the target project in your coding agent. Access to the source repository is required while it is private. A URL alone does not install a skill.
+Open the target project in your coding agent. A URL alone does not install a skill.
 
 ## Ask your agent
 
