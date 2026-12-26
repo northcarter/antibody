@@ -31,7 +31,7 @@ Capture the test identifier, relevant revisions or conditions, observed outcomes
 
 Within authorized edits, persist only confirmed failures with plausible recurrence and a meaningful invariant. Match component, trigger and behavior before assigning an ID. Reuse a matching record. Keep executable checks in the project's normal test tree.
 
-Follow the project's established .antibody layout. Include the ID, component, paths, trigger, failure, cause or uncertainty, invariant, defense type and location, evidence, status, creation date and last full validation date if known. Keep the index consistent with the record. If no format is defined or writes are out of scope, return a concise proposed record without claiming persistence.
+Use [immune memory](immune-memory.md) to create or update the record and index. Report any unresolved gaps or unsaved proposals.
 
 ## 6. Recall
 
